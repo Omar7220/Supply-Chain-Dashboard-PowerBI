@@ -1,48 +1,74 @@
-# Supply Chain Dashboard - Power BI
+# Supply Chain Performance Analytics | Power BI
 
-This repository contains an interactive Power BI dashboard designed to provide insights into various supply chain metrics. The dashboard integrates real-time data from **MSSQL Server** and covers key performance indicators (KPIs) such as sales, shipping performance, order status, customer insights, and product KPIs.
+An interactive Power BI dashboard for exploring sales and profitability, delivery performance, customer segments, order status, and product performance across markets.
 
-## Dashboard Overview
+## Dashboard preview
 
-The Power BI dashboard consists of several sections that allow for dynamic interaction and drill-down into the supply chain data. Below are the primary features:
+The report brings together four analytical perspectives. The screenshots below show the actual dashboard pages.
 
-### 1. Sales & Profit Analysis
-- **Total Sales**: 36.78M  
-- **Average Sales per Customer**: 183.11  
-- **Average Profit per Order**: 21.97  
-- **Top Countries by Sales**: USA, France, Mexico, etc.  
-- **Sales per Payment Method**: Debit, Transfer, Payment, and Cash.
+### Sales and profit analysis
 
-### 2. Delivery and Shipping
-- **Average Days for Scheduled Shipment**: 2.93  
-- **Average Days for Real Shipment**: 3.50  
-- **Count of Orders by Delivery Status**: Late delivery, On-time, Shipping Canceled.
+Explore sales and profitability across markets, countries, and payment methods to identify major contributors and compare performance.
 
-### 3. Customer Insights
-- **Number of Customers**: 180.519K  
-- **Total Sales by Customer Segment**: Corporate, Consumer, Home Office.  
-- **Relation between Number of Customers and Sales Over Time**.
+![Supply chain sales and profit analysis](screenshot-SC/sales%26profit.png)
 
-### 4. Order and Product Status
-- **Count of Orders by Order Status**: Complete, Pending Payment, Processing, etc.  
-- **Top Orders by Region**: Central America, Western Europe, Southeast Asia.  
-- **Total Sales by Market**: LATAM, Europe, Pacific Asia, USCA, and Africa.
+### Delivery and shipping
 
-### 5. Dataset Source 
--https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis
+Investigate scheduled versus actual shipping performance and explore delivery-status patterns to identify potential service issues.
 
-## Key Features
-- **Data Source**: Integrated from **MSSQL Server** for real-time analytics.
-- **Interactivity**: Users can interact with the charts to explore data trends dynamically.
-- **Performance Tracking**: Visualizes the relationship between sales, profit, discount rates, and delivery status.
+![Supply chain delivery and shipping](screenshot-SC/delivey%20and%20shipping.png)
 
-## How to Use
-1. Clone this repository to your local machine.
-2. Open the `.pbix` Power BI file.
-3. Ensure you have access to the **MSSQL Server** instance with the necessary credentials.
-4. Refresh the data to view the most recent insights.
+### Customer insights
 
+Explore customer segments and the relationship between customer activity and sales over time.
 
-## Contributing
-If you'd like to contribute or suggest any improvements, feel free to create an issue or submit a pull request.
+![Supply chain customer insights](screenshot-SC/customer%20insights.png)
 
+### Order and product status
+
+Review order statuses, regional patterns, and sales distribution across markets to understand operational and commercial performance.
+
+![Supply chain order and product status](screenshot-SC/order%20and%20product%20status.png)
+
+## What business questions can it help investigate?
+
+- Which markets and countries contribute most to sales and profit?
+- How does actual shipping performance compare with scheduled expectations?
+- Where are late deliveries or other delivery-status issues concentrated?
+- Which customer segments contribute to sales?
+- How do customer activity and sales change over time?
+- How are orders distributed across statuses and regions?
+- Which markets may warrant deeper operational or commercial investigation?
+
+## Business value
+
+The dashboard connects commercial and operational perspectives in one report. Users can move from high-level performance to delivery, customer, regional, and order-status analysis to identify patterns and focus further investigation.
+
+## Tools and analytical capabilities
+
+- Power BI dashboard design and page navigation
+- KPI reporting, slicers, and interactive visuals
+- Sales and profitability analysis
+- Shipping and delivery-status analysis
+- Customer segmentation and trend analysis
+- Order-status and regional analysis
+- Drill-down exploration across business dimensions
+
+## Dataset
+
+The project uses the DataCo Smart Supply Chain dataset:
+
+[DataCo Smart Supply Chain for Big Data Analysis — Kaggle](https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis)
+
+## Repository files
+
+| File | Description |
+|---|---|
+| `screenshot-SC/` | Dashboard page previews |
+| `Dashoboard_supplychain.pbix` | Power BI report (see note below) |
+
+## Notes
+
+The screenshots demonstrate the report's analytical views. The PBIX file currently stored in this repository appears to be an invalid, very small upload rather than a usable Power BI report. It needs to be re-uploaded from Power BI Desktop before visitors can download and open the report.
+
+Results depend on filters and the underlying dataset. KPI definitions and aggregation logic should be validated before formal business use.
